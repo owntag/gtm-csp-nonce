@@ -1,0 +1,20 @@
+{
+	"name": "gtm-csp-nonce-demo",
+	"version": "1.0.0",
+	"description": "Demo application showing Google Tag Manager with CSP nonce implementation",
+	"main": "server.js",
+	"type": "module",
+	"scripts": {
+	  "start": "node server.js",
+	  "dev": "node --watch server.js"
+	},
+	"keywords": ["gtm", "csp", "nonce", "google-tag-manager"],
+	"author": "",
+	"license": "MIT",
+	"engines": {
+	  "node": ">=24.0.0"
+	},
+	"dependencies": {
+	  "express": "^4.21.2"
+	}
+  }
